@@ -85,6 +85,7 @@ Need **upcoming dividends (₹/share), bonus issues, stock splits, rights, buyba
 - [NSE corporate announcements in Python: what works from the cloud](https://lawrekak.github.io/india-stock-filings-api/2026/11/20/nse-corporate-announcements-python.html)
 - [Upcoming dividends, bonus & splits in India: build a corporate actions calendar](https://lawrekak.github.io/india-stock-filings-api/2026/11/21/india-corporate-actions-calendar-dividends-bonus-splits.html)
 - [Track order wins on BSE automatically: keyword list + real example output](https://lawrekak.github.io/india-stock-filings-api/2026/11/22/track-bse-order-wins-automatically.html)
+- [Results season playbook: get every BSE quarterly result filing the minute it lands](https://lawrekak.github.io/india-stock-filings-api/2026/11/26/results-season-playbook-bse-quarterly-results.html)
 
 ## FAQ
 
