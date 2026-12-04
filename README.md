@@ -87,6 +87,7 @@ Need **upcoming dividends (₹/share), bonus issues, stock splits, rights, buyba
 - [Track order wins on BSE automatically: keyword list + real example output](https://lawrekak.github.io/india-stock-filings-api/2026/11/22/track-bse-order-wins-automatically.html)
 - [Results season playbook: get every BSE quarterly result filing the minute it lands](https://lawrekak.github.io/india-stock-filings-api/2026/11/26/results-season-playbook-bse-quarterly-results.html)
 - [BSE insider trading & SAST disclosures: build a promoter-buying tracker](https://lawrekak.github.io/india-stock-filings-api/2026/11/27/bse-insider-trading-sast-promoter-buying-tracker.html)
+- [Summarise BSE filing PDFs with an LLM: one-line summaries in Python](https://lawrekak.github.io/india-stock-filings-api/2026/12/04/llm-summaries-bse-filing-pdfs-python.html)
 
 ## FAQ
 
